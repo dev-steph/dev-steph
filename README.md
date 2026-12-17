@@ -20,10 +20,6 @@
   <img src="https://github-profile-trophy.vercel.app/?username=dev-steph&theme=onedark&column=7&margin-w=10" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dev-steph&color=blue&style=flat-square" />
-</p>
-
 ### 🔭 Areas of Focus
 
 - **Software & Systems Engineering** — Designing and developing applications, backend services, and integrated software systems.
