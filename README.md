@@ -1,4 +1,4 @@
-# Hi, I'm Stephen 👋
+# Hi, I'm Stephen
 
 <p align="center">
   <strong>Computer Science Student · Software Engineer in the Making · Zambia 🇿🇲</strong>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Software+Engineering;Systems+Development;Building+Practical+Solutions;Exploring+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Software+Engineering;Systems+Development;Building+Practical+Solutions;IoT+%26+Connected+Systems" />
 </p>
 
 <p align="center">
@@ -24,20 +24,10 @@
   <img src="https://komarev.com/ghpvc/?username=dev-steph&color=blue&style=flat-square" />
 </p>
 
-### 👨‍💻 About Me
-
-I'm a Computer Science student with a strong interest in software engineering, systems development, and the engineering of practical technology solutions.
-
-I enjoy working across different layers of software, from application development and database design to backend architecture and system-level problem-solving. I'm particularly interested in understanding how individual components come together to form reliable, functional systems.
-
-Based in Zambia, I'm interested in building technology that addresses real-world challenges, particularly within the African technology landscape.
-
 ### 🔭 Areas of Focus
 
 - **Software & Systems Engineering** — Designing and developing applications, backend services, and integrated software systems.
 - **Backend & Database Engineering** — Working with APIs, data modelling, database management, and application architecture.
-- **Agricultural Technology** — Building digital solutions that address challenges in agriculture, supply chains, and agricultural protection.
-- **Intelligent Systems** — Developing my interest in Artificial Intelligence, Machine Learning, and data-driven applications.
 - **IoT & Connected Systems** — Exploring the intersection of software, hardware, and connected technologies.
 
 ### 🛠️ Tech Stack
@@ -69,14 +59,6 @@ Based in Zambia, I'm interested in building technology that addresses real-world
 
 ### 📫 Connect With Me
 
-<p>
-  <a href="https://www.linkedin.com/in/stephen-kabwe-755491362/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Engineering ideas into solutions, one system at a time.</i>
-</p>
+<a href="https://www.linkedin.com/in/stephen-kabwe-755491362/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
