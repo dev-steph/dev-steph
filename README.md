@@ -1,23 +1,12 @@
+
 # Hi, I'm Stephen
 
 <p align="center">
-  <strong>Computer Science Student · Software Engineer in the Making · Zambia 🇿🇲</strong>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Stephen&fontSize=60&fontAlignY=35" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Software+Engineering;Systems+Development;Building+Practical+Solutions;IoT+%26+Connected+Systems" />
+  <strong>Computer Science Student · Software Engineer · Zambia 🇿🇲</strong>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=dev-steph&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dev-steph&theme=onedark&column=7&margin-w=10" />
 </p>
 
 ### 🔭 Areas of Focus
